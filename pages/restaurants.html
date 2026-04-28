@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find the best Khmer restaurants in Cambodia. From Phnom Penh to Siem Reap, discover authentic Cambodian dining.">
+  <meta property="og:title" content="Restaurants - nhamEy">
+  <meta property="og:description" content="Top-rated Cambodian restaurants serving authentic Khmer cuisine.">
+  <link rel="shortcut icon" href="../images/icon-for-mini-1.png" type="image/x-icon">
+  <title>Restaurants - nhamEy</title>
+  <link rel="stylesheet" href="../src/output.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Khmer:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="font-sans bg-surface text-text antialiased dark:bg-surface-dark dark:text-text-dark">
+
+  <header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-primary/10 dark:bg-surface-dark/90 dark:border-primary-dark/20">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="../index.html" class="flex items-center gap-2" aria-label="nhamEy Home">
+          <img src="../images/logo-v2.png" alt="nhamEy" class="h-8 w-auto dark:invert">
+        </a>
+        <ul class="hidden md:flex items-center gap-8">
+          <li><a href="../index.html" class="text-[1rem] font-medium text-text hover:text-secondary transition-colors dark:text-text-dark dark:hover:text-secondary-dark">Home</a></li>
+          <li><a href="./dishes.html" class="text-[1rem] font-medium text-text hover:text-secondary transition-colors dark:text-text-dark dark:hover:text-secondary-dark">Dishes</a></li>
+          <li><a href="./restaurants.html" class="text-[1rem] font-medium text-secondary dark:text-secondary-dark" aria-current="page">Restaurants</a></li>
+          <li><a href="./about.html" class="text-[1rem] font-medium text-text hover:text-secondary transition-colors dark:text-text-dark dark:hover:text-secondary-dark">About</a></li>
+          <li><a href="./contact.html" class="px-5 py-2.5 bg-secondary text-white rounded-full text-[1rem] font-medium hover:bg-secondary-dark transition-colors dark:bg-secondary-dark dark:hover:bg-secondary">Contact</a></li>
+        </ul>
+        <button id="menu-btn" class="md:hidden p-2 rounded-lg text-text hover:bg-primary/5 dark:text-text-dark dark:hover:bg-primary-dark/10" aria-label="Toggle menu" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-primary/10 dark:border-primary-dark/20">
+        <ul class="flex flex-col gap-2 pt-4">
+          <li><a href="../index.html" class="block px-4 py-3 rounded-lg text-[1rem] text-text hover:bg-primary/5 dark:text-text-dark dark:hover:bg-primary-dark/10">Home</a></li>
+          <li><a href="./dishes.html" class="block px-4 py-3 rounded-lg text-[1rem] text-text hover:bg-primary/5 dark:text-text-dark dark:hover:bg-primary-dark/10">Dishes</a></li>
+          <li><a href="./restaurants.html" class="block px-4 py-3 rounded-lg text-[1rem] text-secondary font-medium hover:bg-secondary/5 dark:text-secondary-dark dark:hover:bg-secondary-dark/10" aria-current="page">Restaurants</a></li>
+          <li><a href="./about.html" class="block px-4 py-3 rounded-lg text-[1rem] text-text hover:bg-primary/5 dark:text-text-dark dark:hover:bg-primary-dark/10">About</a></li>
+          <li><a href="./contact.html" class="block px-4 py-3 rounded-lg text-[1rem] text-secondary font-medium hover:bg-secondary/5 dark:text-secondary-dark dark:hover:bg-secondary-dark/10">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative py-20 lg:py-28 bg-primary dark:bg-primary-dark" aria-label="Page header">
+      <div class="absolute inset-0 opacity-20">
+        <img src="../images/chanrey-tree-restaurant.jpg" alt="" class="w-full h-full object-cover">
+      </div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 mb-6 text-[0.875rem] font-medium tracking-wide uppercase bg-accent/20 text-accent rounded-full dark:bg-accent-dark/20 dark:text-accent-dark">Dining Guide</span>
+        <h1 class="text-[3.5rem] md:text-[4rem] font-bold text-white leading-[1.1] mb-6">Where to <span class="text-accent dark:text-accent-dark">Eat</span></h1>
+        <p class="text-[1.125rem] text-white/70 max-w-2xl mx-auto dark:text-text-dark/70">Curated restaurants serving the most authentic Khmer cuisine across Cambodia.</p>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-28 bg-surface dark:bg-surface-dark" aria-labelledby="listings-heading">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-12 gap-4" data-aos="fade-up">
+          <div>
+            <h2 id="listings-heading" class="text-[2rem] font-bold text-primary dark:text-text-dark">Restaurant Listings</h2>
+            <p class="mt-2 text-[1rem] text-muted dark:text-muted-dark">8 hand-picked dining destinations</p>
+          </div>
+          <div class="flex gap-2">
+            <button class="px-4 py-2 rounded-full text-[0.875rem] font-medium bg-secondary text-white dark:bg-secondary-dark">All Cities</button>
+            <button class="px-4 py-2 rounded-full text-[0.875rem] font-medium bg-primary/5 text-primary hover:bg-primary/10 transition-colors dark:bg-white/5 dark:text-text-dark dark:hover:bg-white/10">Phnom Penh</button>
+            <button class="px-4 py-2 rounded-full text-[0.875rem] font-medium bg-primary/5 text-primary hover:bg-primary/10 transition-colors dark:bg-white/5 dark:text-text-dark dark:hover:bg-white/10">Siem Reap</button>
+          </div>
+        </div>
+
+        <div class="space-y-6">
+          <article class="flex flex-col lg:flex-row bg-white dark:bg-primary-dark rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all border border-primary/5 dark:border-primary-dark/20" data-aos="fade-up">
+            <div class="lg:w-2/5 aspect-[16/10] lg:aspect-auto overflow-hidden">
+              <img src="../images/malis-restaurant.jpg" alt="Malis Restaurant exterior" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:w-3/5 p-6 lg:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="px-3 py-1 text-[0.75rem] font-medium bg-accent/10 text-accent rounded-full dark:bg-accent-dark/10 dark:text-accent-dark">Fine Dining</span>
+                  <div class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <span class="text-[0.875rem] font-semibold text-primary dark:text-text-dark">4.9</span>
+                  </div>
+                </div>
+                <h3 class="text-[1.5rem] font-bold text-primary mb-2 dark:text-text-dark">Malis Restaurant</h3>
+                <p class="text-[1rem] text-muted mb-4 dark:text-muted-dark">Executive Chef Luu Meng revives forgotten royal recipes with contemporary presentation. The Fish Amok here is widely considered the best in Cambodia.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Royal Khmer</span>
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Wine Pairing</span>
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Riverside</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-primary/5 dark:border-primary-dark/20">
+                <div class="flex items-center gap-4 text-[0.875rem] text-muted dark:text-muted-dark">
+                  <span class="flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Phnom Penh</span>
+                  <span class="flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Open: 11AM - 10PM</span>
+                </div>
+                <span class="text-[0.875rem] font-semibold text-secondary dark:text-secondary-dark">$$$</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col lg:flex-row bg-white dark:bg-primary-dark rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all border border-primary/5 dark:border-primary-dark/20" data-aos="fade-up">
+            <div class="lg:w-2/5 aspect-[16/10] lg:aspect-auto overflow-hidden">
+              <img src="../images/dine-al-fresco-at-friends.jpg" alt="Friends the Restaurant interior" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:w-3/5 p-6 lg:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="px-3 py-1 text-[0.75rem] font-medium bg-secondary/10 text-secondary rounded-full dark:bg-secondary-dark/10 dark:text-secondary-dark">Social Enterprise</span>
+                  <div class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <span class="text-[0.875rem] font-semibold text-primary dark:text-text-dark">4.7</span>
+                  </div>
+                </div>
+                <h3 class="text-[1.5rem] font-bold text-primary mb-2 dark:text-text-dark">Friends the Restaurant</h3>
+                <p class="text-[1rem] text-muted mb-4 dark:text-muted-dark">A social enterprise training marginalized youth in hospitality. Modern Khmer fusion with a mission. Every meal supports education programs.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Fusion</span>
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Vegetarian Options</span>
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Garden Setting</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-primary/5 dark:border-primary-dark/20">
+                <div class="flex items-center gap-4 text-[0.875rem] text-muted dark:text-muted-dark">
+                  <span class="flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Siem Reap</span>
+                  <span class="flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Open: 11AM - 9PM</span>
+                </div>
+                <span class="text-[0.875rem] font-semibold text-secondary dark:text-secondary-dark">$$</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col lg:flex-row bg-white dark:bg-primary-dark rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all border border-primary/5 dark:border-primary-dark/20" data-aos="fade-up">
+            <div class="lg:w-2/5 aspect-[16/10] lg:aspect-auto overflow-hidden">
+              <img src="../images/romdeng-restaurant.jpg" alt="Romdeng restaurant courtyard" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:w-3/5 p-6 lg:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="px-3 py-1 text-[0.75rem] font-medium bg-secondary/10 text-secondary rounded-full dark:bg-secondary-dark/10 dark:text-secondary-dark">Social Enterprise</span>
+                  <div class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <span class="text-[0.875rem] font-semibold text-primary dark:text-text-dark">4.6</span>
+                  </div>
+                </div>
+                <h3 class="text-[1.5rem] font-bold text-primary mb-2 dark:text-text-dark">Romdeng</h3>
+                <p class="text-[1rem] text-muted mb-4 dark:text-muted-dark">Housed in a restored colonial villa with a stunning swimming pool. Serves traditional Khmer countryside dishes with ingredients from their own farm.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Countryside</span>
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Poolside</span>
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Colonial Villa</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-primary/5 dark:border-primary-dark/20">
+                <div class="flex items-center gap-4 text-[0.875rem] text-muted dark:text-muted-dark">
+                  <span class="flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Phnom Penh</span>
+                  <span class="flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Open: 11AM - 10PM</span>
+                </div>
+                <span class="text-[0.875rem] font-semibold text-secondary dark:text-secondary-dark">$$</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col lg:flex-row bg-white dark:bg-primary-dark rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all border border-primary/5 dark:border-primary-dark/20" data-aos="fade-up">
+            <div class="lg:w-2/5 aspect-[16/10] lg:aspect-auto overflow-hidden">
+              <img src="../images/chanrey-tree-restaurant.jpg" alt="Chanrey Tree restaurant" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:w-3/5 p-6 lg:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="px-3 py-1 text-[0.75rem] font-medium bg-accent/10 text-accent rounded-full dark:bg-accent-dark/10 dark:text-accent-dark">Fine Dining</span>
+                  <div class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <span class="text-[0.875rem] font-semibold text-primary dark:text-text-dark">4.8</span>
+                  </div>
+                </div>
+                <h3 class="text-[1.5rem] font-bold text-primary mb-2 dark:text-text-dark">Chanrey Tree</h3>
+                <p class="text-[1rem] text-muted mb-4 dark:text-muted-dark">Elegant Siem Reap dining near Angkor Wat. Chef Sothea elevates provincial Khmer recipes with refined techniques and local organic produce.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Provincial</span>
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Organic</span>
+                  <span class="px-3 py-1 text-[0.75rem] bg-primary/5 text-primary rounded-full dark:bg-white/10 dark:text-text-dark">Near Angkor</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-primary/5 dark:border-primary-dark/20">
+                <div class="flex items-center gap-4 text-[0.875rem] text-muted dark:text-muted-dark">
+                  <span class="flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Siem Reap</span>
+                  <span class="flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Open: 10AM - 10PM</span>
+                </div>
+                <span class="text-[0.875rem] font-semibold text-secondary dark:text-secondary-dark">$$$</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-28 bg-primary dark:bg-primary-dark" aria-labelledby="featured-spot-heading">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div data-aos="fade-right">
+            <span class="inline-block px-4 py-1.5 mb-6 text-[0.875rem] font-medium tracking-wide uppercase bg-accent/20 text-accent rounded-full dark:bg-accent-dark/20 dark:text-accent-dark">Featured Spot</span>
+            <h2 id="featured-spot-heading" class="text-[2rem] md:text-[2.5rem] font-bold text-white leading-tight mb-6">Discover Local Markets</h2>
+            <p class="text-[1rem] text-white/70 mb-6 leading-relaxed dark:text-text-dark/70">For the most authentic Khmer experience, visit the bustling local markets. Psar Thmei (Central Market) and Psar Toul Tom Poung (Russian Market) in Phnom Penh offer incredible street food stalls where locals have eaten for generations.</p>
+            <p class="text-[1rem] text-white/70 mb-8 leading-relaxed dark:text-text-dark/70">From freshly grilled squid to num pang (Khmer sandwiches) and sugar cane juice, these markets are where Cambodian food culture truly lives.</p>
+            <div class="flex flex-wrap gap-4">
+              <div class="flex items-center gap-2 text-white/80 dark:text-text-dark/80">
+                <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span class="text-[0.875rem]">Phnom Penh</span>
+              </div>
+              <div class="flex items-center gap-2 text-white/80 dark:text-text-dark/80">
+                <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span class="text-[0.875rem]">5AM - 6PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-4" data-aos="fade-left">
+            <div class="aspect-[3/4] rounded-2xl overflow-hidden">
+              <img src="../images/Central-Market.jpg" alt="Psar Thmei Central Market" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-[3/4] rounded-2xl overflow-hidden mt-8">
+              <img src="../images/toul-tum-pong.jpg" alt="Street food stall at Russian Market" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-primary text-white dark:bg-primary-dark dark:text-text-dark" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-16">
+        <div class="space-y-4">
+          <img src="../images/logo-v2.png" alt="nhamEy" class="h-8 w-auto invert dark:invert-0">
+          <p class="text-[0.875rem] text-white/70 dark:text-text-dark/70 max-w-xs">Discover authentic Khmer cuisine. From street food to royal dishes, explore Cambodia's rich culinary heritage.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h3 class="text-[1.25rem] font-semibold mb-4">Explore</h3>
+          <ul class="space-y-3">
+            <li><a href="../index.html" class="text-[1rem] text-white/70 hover:text-accent transition-colors dark:text-text-dark/70 dark:hover:text-accent-dark">Home</a></li>
+            <li><a href="./dishes.html" class="text-[1rem] text-white/70 hover:text-accent transition-colors dark:text-text-dark/70 dark:hover:text-accent-dark">Dishes</a></li>
+            <li><a href="./restaurants.html" class="text-[1rem] text-white/70 hover:text-accent transition-colors dark:text-text-dark/70 dark:hover:text-accent-dark">Restaurants</a></li>
+            <li><a href="./about.html" class="text-[1rem] text-white/70 hover:text-accent transition-colors dark:text-text-dark/70 dark:hover:text-accent-dark">About Us</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h3 class="text-[1.25rem] font-semibold mb-4">Connect</h3>
+          <ul class="space-y-3 text-[1rem] text-white/70 dark:text-text-dark/70">
+            <li class="flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Phnom Penh, Cambodia
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              hello@nhamey.com
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-8 border-t border-white/10 dark:border-white/5 text-center text-[0.875rem] text-white/50 dark:text-text-dark/50">
+        <p>&copy; 2026 nhamEy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 600, once: true, offset: 100 });
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn?.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', !menu.classList.contains('hidden'));
+    });
+  </script>
+</body>
+</html>
